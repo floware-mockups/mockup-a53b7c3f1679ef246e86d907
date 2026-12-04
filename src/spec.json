@@ -255,7 +255,8 @@
         "Data esigibilità",
         "Esito proposto",
         "Motivo",
-        "Scadenza controllo"
+        "Scadenza controllo",
+        "Valutazione responsabile"
       ],
       "rows": [
         [
@@ -265,7 +266,8 @@
           "10/01/2026",
           "Reimputare",
           "La consegna prevista è nell'anno successivo",
-          "18/11/2025"
+          "18/11/2025",
+          "—"
         ],
         [
           "R-2042",
@@ -274,7 +276,8 @@
           "31/10/2025",
           "Cancellare",
           "La data prevista è passata: confermare se il credito è ancora dovuto",
-          "20/11/2025"
+          "20/11/2025",
+          "—"
         ],
         [
           "R-2043",
@@ -283,7 +286,8 @@
           "15/02/2026",
           "Valutare FPV",
           "La spesa è prevista nel 2026: controllare la copertura",
-          "24/11/2025"
+          "24/11/2025",
+          "—"
         ],
         [
           "R-2045",
@@ -292,7 +296,8 @@
           "Da definire",
           "Da decidere",
           "Nessun atto collegato al residuo",
-          "30/11/2025"
+          "30/11/2025",
+          "—"
         ],
         [
           "R-2046",
@@ -301,7 +306,8 @@
           "20/02/2026",
           "Reimputare",
           "L'atto indica una prestazione nel 2026",
-          "03/12/2025"
+          "03/12/2025",
+          "—"
         ],
         [
           "R-2047",
@@ -310,7 +316,8 @@
           "Da definire",
           "Cancellare",
           "Confermare che l'importo non sia più da incassare",
-          "05/12/2025"
+          "05/12/2025",
+          "—"
         ],
         [
           "R-2048",
@@ -319,7 +326,8 @@
           "05/12/2025",
           "Mantenere",
           "La data prevista è entro l'anno",
-          "09/12/2025"
+          "09/12/2025",
+          "—"
         ]
       ],
       "form": [
@@ -336,5 +344,14 @@
   "theme": {
     "palette": "ardesia",
     "fonts": "istituzionale"
-  }
+  },
+  "custom": [
+    {
+      "name": "AnalisiResiduo",
+      "title": "Analisi del residuo",
+      "description": "Analisi degli atti e dei controlli, collegamenti confermati e valutazione del responsabile.",
+      "role": "detail",
+      "pageId": "residui"
+    }
+  ]
 }

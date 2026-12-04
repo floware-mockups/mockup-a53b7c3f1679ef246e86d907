@@ -1,0 +1,340 @@
+{
+  "title": "Revisione dei residui di bilancio",
+  "description": "Registro per verificare i residui, ritrovare gli atti e suggerire se mantenere, cancellare, reimputare o finanziare con FPV. Ricerca e filtri aiutano a trovare le pratiche e a controllare le scadenze.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "residui",
+      "title": "Registro residui",
+      "description": "Elenco dei residui da controllare, con proposta di esito e atto di riferimento. La ricerca e i filtri per stato sono disponibili sopra la tabella.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "8"
+        },
+        {
+          "label": "Da mantenere",
+          "value": "2"
+        },
+        {
+          "label": "Da reimputare",
+          "value": "2"
+        },
+        {
+          "label": "Scadenze in arrivo",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Tipo",
+        "Fornitore",
+        "Importo",
+        "Capitolo",
+        "Scadenza",
+        "Stato",
+        "Suggerimento"
+      ],
+      "rows": [
+        [
+          "R-2041",
+          "Passivo",
+          "Lumo Forniture",
+          "€ 4.820,00",
+          "Manutenzioni",
+          "18/11/2025",
+          "Da verificare",
+          "Valutare reimputazione: atto indica consegna nel 2026"
+        ],
+        [
+          "R-2042",
+          "Attivo",
+          "Vela Servizi",
+          "€ 2.150,00",
+          "Servizi scolastici",
+          "20/11/2025",
+          "Da verificare",
+          "Controllare incasso: scadenza dell'atto superata"
+        ],
+        [
+          "R-2043",
+          "Passivo",
+          "Nubi Impianti",
+          "€ 8.400,00",
+          "Edifici pubblici",
+          "24/11/2025",
+          "Da verificare",
+          "Possibile FPV: spesa prevista nel 2026"
+        ],
+        [
+          "R-2044",
+          "Passivo",
+          "Ramo Verde",
+          "€ 1.760,00",
+          "Verde pubblico",
+          "27/11/2025",
+          "Da mantenere",
+          "Atto e scadenza indicano pagamento entro l'anno"
+        ],
+        [
+          "R-2045",
+          "Attivo",
+          "Lume Trasporti",
+          "€ 3.300,00",
+          "Mobilità",
+          "30/11/2025",
+          "Da verificare",
+          "Cercare atto: manca un riferimento collegato"
+        ],
+        [
+          "R-2046",
+          "Passivo",
+          "Filo Tecnico",
+          "€ 5.920,00",
+          "Manutenzioni",
+          "03/12/2025",
+          "Da reimputare",
+          "Atto collegato prevede esecuzione nel 2026"
+        ],
+        [
+          "R-2047",
+          "Attivo",
+          "Vela Servizi",
+          "€ 980,00",
+          "Servizi scolastici",
+          "05/12/2025",
+          "Da cancellare",
+          "Verificare che il credito non sia più dovuto"
+        ],
+        [
+          "R-2048",
+          "Passivo",
+          "Nubi Impianti",
+          "€ 2.700,00",
+          "Edifici pubblici",
+          "09/12/2025",
+          "Da mantenere",
+          "Impegno esigibile entro il 2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Tipo",
+        "Fornitore",
+        "Importo",
+        "Capitolo",
+        "Scadenza",
+        "Stato",
+        "Suggerimento"
+      ]
+    },
+    {
+      "id": "atti",
+      "title": "Atti collegati",
+      "description": "Atti trovati per i residui. Controlla la corrispondenza e usa la data prevista per valutare quando l'importo diventa esigibile.",
+      "metrics": [
+        {
+          "label": "Atti trovati",
+          "value": "6"
+        },
+        {
+          "label": "Collegamenti da confermare",
+          "value": "2"
+        },
+        {
+          "label": "Senza atto",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero atto",
+        "Data",
+        "Oggetto",
+        "Fornitore",
+        "Importo",
+        "Data prevista",
+        "Residuo collegato"
+      ],
+      "rows": [
+        [
+          "D-731",
+          "12/03/2025",
+          "Intervento edificio Nubi",
+          "Nubi Impianti",
+          "€ 8.400,00",
+          "15/02/2026",
+          "R-2043"
+        ],
+        [
+          "D-748",
+          "21/03/2025",
+          "Forniture per manutenzioni",
+          "Lumo Forniture",
+          "€ 4.820,00",
+          "10/01/2026",
+          "R-2041"
+        ],
+        [
+          "D-806",
+          "08/04/2025",
+          "Manutenzione aree verdi",
+          "Ramo Verde",
+          "€ 1.760,00",
+          "30/11/2025",
+          "R-2044"
+        ],
+        [
+          "D-842",
+          "16/04/2025",
+          "Servizi di trasporto",
+          "Lume Trasporti",
+          "€ 3.300,00",
+          "30/11/2025",
+          "Da collegare"
+        ],
+        [
+          "D-901",
+          "02/05/2025",
+          "Interventi tecnici",
+          "Filo Tecnico",
+          "€ 5.920,00",
+          "20/02/2026",
+          "R-2046"
+        ],
+        [
+          "D-935",
+          "09/05/2025",
+          "Servizi scolastici",
+          "Vela Servizi",
+          "€ 2.150,00",
+          "31/10/2025",
+          "R-2042"
+        ],
+        [
+          "D-972",
+          "19/05/2025",
+          "Impianti edificio Nubi",
+          "Nubi Impianti",
+          "€ 2.700,00",
+          "05/12/2025",
+          "R-2048"
+        ]
+      ],
+      "form": [
+        "Numero atto",
+        "Data",
+        "Oggetto",
+        "Fornitore",
+        "Importo",
+        "Data prevista",
+        "Residuo collegato"
+      ]
+    },
+    {
+      "id": "controlli",
+      "title": "Controlli da fare",
+      "description": "Rivedi i casi in cui l'atto o la data di esigibilità non bastano per decidere. Le proposte sono un aiuto e vanno confermate dal responsabile.",
+      "metrics": [
+        {
+          "label": "Controlli aperti",
+          "value": "6"
+        },
+        {
+          "label": "Date da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Esiti da confermare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Controllo",
+        "Atto trovato",
+        "Data esigibilità",
+        "Esito proposto",
+        "Motivo",
+        "Scadenza controllo"
+      ],
+      "rows": [
+        [
+          "R-2041",
+          "Verificare consegna",
+          "D-748",
+          "10/01/2026",
+          "Reimputare",
+          "La consegna prevista è nell'anno successivo",
+          "18/11/2025"
+        ],
+        [
+          "R-2042",
+          "Verificare credito",
+          "D-935",
+          "31/10/2025",
+          "Cancellare",
+          "La data prevista è passata: confermare se il credito è ancora dovuto",
+          "20/11/2025"
+        ],
+        [
+          "R-2043",
+          "Verificare copertura",
+          "D-731",
+          "15/02/2026",
+          "Valutare FPV",
+          "La spesa è prevista nel 2026: controllare la copertura",
+          "24/11/2025"
+        ],
+        [
+          "R-2045",
+          "Trovare atto",
+          "Non trovato",
+          "Da definire",
+          "Da decidere",
+          "Nessun atto collegato al residuo",
+          "30/11/2025"
+        ],
+        [
+          "R-2046",
+          "Confermare esigibilità",
+          "D-901",
+          "20/02/2026",
+          "Reimputare",
+          "L'atto indica una prestazione nel 2026",
+          "03/12/2025"
+        ],
+        [
+          "R-2047",
+          "Verificare credito",
+          "Non trovato",
+          "Da definire",
+          "Cancellare",
+          "Confermare che l'importo non sia più da incassare",
+          "05/12/2025"
+        ],
+        [
+          "R-2048",
+          "Confermare scadenza",
+          "D-972",
+          "05/12/2025",
+          "Mantenere",
+          "La data prevista è entro l'anno",
+          "09/12/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Controllo",
+        "Atto trovato",
+        "Data esigibilità",
+        "Esito proposto",
+        "Motivo",
+        "Scadenza controllo"
+      ]
+    }
+  ],
+  "theme": {
+    "palette": "ardesia",
+    "fonts": "istituzionale"
+  }
+}

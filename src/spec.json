@@ -126,7 +126,31 @@
         "Scadenza",
         "Stato",
         "Suggerimento"
-      ]
+      ],
+      "statusColumn": 6,
+      "view": "kanban",
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 6,
+            "options": [
+              "Da verificare",
+              "Da mantenere",
+              "Da reimputare",
+              "Da cancellare",
+              "Da finanziare con FPV"
+            ]
+          }
+        ],
+        "laneOrder": [
+          "Da verificare",
+          "Da mantenere",
+          "Da reimputare",
+          "Da cancellare",
+          "Da finanziare con FPV"
+        ]
+      }
     },
     {
       "id": "atti",
@@ -352,6 +376,14 @@
       "description": "Analisi degli atti e dei controlli, collegamenti confermati e valutazione del responsabile.",
       "role": "detail",
       "pageId": "residui"
+    },
+    {
+      "name": "DecisioneGestioneResiduo",
+      "title": "Decidi gestione",
+      "description": "Scelta del responsabile con aggiornamento dello Stato e registrazione nel Suggerimento.",
+      "role": "cell",
+      "pageId": "residui",
+      "column": "Stato"
     }
   ]
 }
